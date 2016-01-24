@@ -10,4 +10,4 @@ But, if you use `libgo`, it can avoid thread blocked. It will hook blocking netw
 
 So, you can use synchronous library directly in you program, likes `hiredis` `mysqlclient`, and so on.
 
-`libgo` supports most of feature for development, likes `coroutine mutex`, `coroutine read-write mutex`, `channel`, `timer`, `await` and so on.
+`libgo` is a complete development framework, it supports most of feature for development, likes `coroutine mutex`, `coroutine read-write mutex`, `channel`, `timer`, `await` and so on.
