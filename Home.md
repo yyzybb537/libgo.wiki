@@ -12,3 +12,12 @@ But, if you use `libgo`, it can avoid thread blocked. It will hook blocking netw
 So, you can use synchronous library directly in you program, likes `hiredis` `mysqlclient`, and so on.
 
 `libgo` is a complete development framework, it supports most of feature for development, likes `coroutine mutex`, `coroutine read-write mutex`, `channel`, `timer`, `await` and so on.
+
+| Go                         | libgo(C++)                  |
+| -----                      |----                         |
+| go foo()                   | go foo;                     |
+| go foo(arg1, arg2)         | go []{ foo(arg1, arg2); }   |
+| runtime.Gosched()          | co_yield;                   |
+| c := make(chan bool)       | co_chan<bool> c;            |
+| c <- x                     | c << x;                     |
+| x := <- c                  | c >> x;                     |
